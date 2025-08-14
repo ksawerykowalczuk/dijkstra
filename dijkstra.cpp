@@ -39,7 +39,7 @@ void DIJ(vector<vector<Element>> tablicaPolaczen)
             }
         }
     }
-    if (tablicaOdleglosci[tablicaPolaczen.size()] == INT_MAX)
+    if (tablicaOdleglosci[tablicaPolaczen.size()-1] == INT_MAX)
     {
         cout << "NIE";
     }
